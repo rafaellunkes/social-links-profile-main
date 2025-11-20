@@ -1,0 +1,142 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+:root {
+    --blue: hsl(228, 45%, 44%);
+    --green: hsl(75, 94%, 57%, 85%);
+    --white: hsl(0, 0%, 100%, 80%);
+    --grey-700: hsl(0, 0%, 20%);
+    --grey-800: hsl(0, 0%, 12%);
+    --grey-900: hsl(0, 0%, 8%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 0.875em;
+    font-family: "Inter", sans-serif;
+    color: white;
+}
+
+body {
+    height: 100vh;
+    height: 100dvh;
+    background-color: var(--grey-900);
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+}
+
+article {
+    width: clamp(23.35rem, calc(21.3rem + 7.5vw), 27.35rem);
+    padding: clamp(1.7rem, 1.33em + 1.48vw , 2.85rem);
+    gap: 1.7rem;
+    margin: 1rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: var(--grey-800);
+    border-radius: 0.8rem;
+}
+
+img {
+    width: 6.3rem;
+    border-radius: 50%;
+}
+
+h1 {
+    font-size: 1.7rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-block-end: -1.1rem;
+}
+
+h2 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--green);
+    margin-block-end: -0.2rem;
+}
+
+p {
+    font-weight: 400;
+    margin-block-end: 0.2rem;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 1.2rem;
+}
+
+li {
+    background-color: var(--grey-700);
+    text-align: center;
+    padding: 1rem;
+    font-weight: 700;
+    border-radius: 0.5rem;
+    color: var(--white);
+}
+
+ul a {
+    text-decoration: none;
+}
+
+li:hover {
+    background-color: var(--green);
+    color: var(--grey-700);
+    cursor: pointer;
+}
+
+footer { 
+    margin: 0.5em;
+    font-size: 0.5rem;
+    text-align: center; 
+}
+
+.attribution a { color: var(--blue); }
+
+
+/* 
+- Weights: 400, 600, 700
+
+desk
+    cont  
+        383px de largura
+        612px de altura
+        pad 40px
+        gap 17px
+    foto 
+        88x88
+    itens 
+        304x44
+        pad 18px  
+        
+mob
+    cont
+        327x579
+        pad 24px
+        gap 16px
+    foto
+        88x88
+    itens
+        279x44
+        pad 18
+        */
