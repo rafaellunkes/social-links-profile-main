@@ -18,7 +18,8 @@
 }
 
 html {
-    font-size: 0.875em;
+    font-size: clamp(0.875rem, calc(0.875rem + 0.625 * ((100vw - 90rem) / 30)), 1.5rem);
+
     font-family: "Inter", sans-serif;
     color: white;
 }
@@ -62,7 +63,7 @@ img {
 h1 {
     font-size: 1.7rem;
     font-weight: 600;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.07rem;
     margin-block-end: -1.1rem;
 }
 
@@ -95,10 +96,6 @@ li {
     color: var(--white);
 }
 
-ul a {
-    text-decoration: none;
-}
-
 li:hover {
     background-color: var(--green);
     color: var(--grey-700);
@@ -106,8 +103,8 @@ li:hover {
 }
 
 footer { 
-    margin: 0.5em;
-    font-size: 0.8rem;
+    margin: clamp(0.7rem, 0.5em + 1vw , 0.85rem);
+    font-size: clamp(0.8rem, calc(0.8rem + 0.2 * ((100vw - 90rem) / 30)), 0.85rem);
     text-align: center; 
 }
 
